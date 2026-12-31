@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Manyata-Acharya/Manyata-Acharya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Manyata Acharya 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech CSIT Student at ITER, SOA University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Frontend Developer passionate about building websites and exploring creative ideas through code.
+
+### 👩‍💻 About Me
+- Interested in Frontend Development and Human-Computer Interaction (HCI).
+- Enjoy building websites and experimenting with web design.
+- Exploring Data Structures and Algorithms.
+- Always curious to learn new technologies and improve my skills.
+
+### 🛠️ Tech Stack
+- HTML
+- CSS
+- JavaScript (Learning)
+- C (Basic)
+- Java (Basic)
+
+---
+✨ Learning, building, and growing one step at a time!
